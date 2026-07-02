@@ -1,0 +1,8 @@
+# Local/private source materials
+originals/
+*.rar
+
+# OS files
+Thumbs.db
+.DS_Store
+
